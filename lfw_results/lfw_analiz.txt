@@ -1,0 +1,128 @@
+================================================================================
+LFW FACE RECOGNITION BENCHMARK - DETAILED REPORT
+================================================================================
+
+Test Date: 2025-11-19 13:46:22
+Number of Models Tested: 3
+
+SUMMARY PERFORMANCE TABLE
+--------------------------------------------------------------------------------
+Model                Same Person     Diff Person     Best F1      Time        
+--------------------------------------------------------------------------------
+ArcFace              0.6403          -0.0001         0.9846       259.28      ms
+FaceNet              0.6902          0.0370          0.9391       55.69       ms
+DeepFace             0.4384          0.1170          0.8000       115.39      ms
+
+
+DETAILED ANALYSIS
+================================================================================
+
+Model: ArcFace
+--------------------------------------------------------------------------------
+  Test Pairs: 100
+  Failed Extractions: 1
+  Avg Processing Time: 259.28ms
+
+  Same Person Similarity:
+    • Avg: 0.6403
+    • Min/Max: -0.0471 / 0.8176
+    • Std: 0.1421
+    • Count: 99
+
+  Different Person Similarity:
+    • Avg: -0.0001
+    • Min/Max: -0.1655 / 0.2106
+    • Std: 0.0587
+    • Count: 500
+
+  Performance by Threshold:
+    • 0.3: Precision=1.000, Recall=0.970, F1=0.985, Accuracy=0.995
+    • 0.4: Precision=1.000, Recall=0.960, F1=0.979, Accuracy=0.993
+    • 0.5: Precision=1.000, Recall=0.899, F1=0.947, Accuracy=0.983
+    • 0.6: Precision=1.000, Recall=0.727, F1=0.842, Accuracy=0.955
+    • 0.7: Precision=1.000, Recall=0.364, F1=0.533, Accuracy=0.895
+    • 0.8: Precision=1.000, Recall=0.040, F1=0.078, Accuracy=0.841
+
+
+Model: FaceNet
+--------------------------------------------------------------------------------
+  Test Pairs: 100
+  Failed Extractions: 82
+  Avg Processing Time: 55.69ms
+
+  Same Person Similarity:
+    • Avg: 0.6902
+    • Min/Max: 0.2088 / 0.9009
+    • Std: 0.1566
+    • Count: 59
+
+  Different Person Similarity:
+    • Avg: 0.0370
+    • Min/Max: -0.3305 / 0.4834
+    • Std: 0.1484
+    • Count: 295
+
+  Performance by Threshold:
+    • 0.3: Precision=0.806, Recall=0.983, F1=0.885, Accuracy=0.958
+    • 0.4: Precision=0.964, Recall=0.915, F1=0.939, Accuracy=0.980
+    • 0.5: Precision=1.000, Recall=0.864, F1=0.927, Accuracy=0.977
+    • 0.6: Precision=1.000, Recall=0.780, F1=0.876, Accuracy=0.963
+    • 0.7: Precision=1.000, Recall=0.593, F1=0.745, Accuracy=0.932
+    • 0.8: Precision=1.000, Recall=0.271, F1=0.427, Accuracy=0.879
+
+
+Model: DeepFace
+--------------------------------------------------------------------------------
+  Test Pairs: 100
+  Failed Extractions: 0
+  Avg Processing Time: 115.39ms
+
+  Same Person Similarity:
+    • Avg: 0.4384
+    • Min/Max: 0.1002 / 0.7727
+    • Std: 0.1597
+    • Count: 100
+
+  Different Person Similarity:
+    • Avg: 0.1170
+    • Min/Max: 0.0082 / 0.4349
+    • Std: 0.0715
+    • Count: 500
+
+  Performance by Threshold:
+    • 0.3: Precision=0.844, Recall=0.760, F1=0.800, Accuracy=0.937
+    • 0.4: Precision=0.984, Recall=0.610, F1=0.753, Accuracy=0.933
+    • 0.5: Precision=1.000, Recall=0.390, F1=0.561, Accuracy=0.898
+    • 0.6: Precision=1.000, Recall=0.180, F1=0.305, Accuracy=0.863
+    • 0.7: Precision=1.000, Recall=0.030, F1=0.058, Accuracy=0.838
+    • 0.8: Precision=0.000, Recall=0.000, F1=0.000, Accuracy=0.833
+
+
+================================================================================
+BEST MODEL RECOMMENDATION
+================================================================================
+
+1. BEST DISCRIMINATION: FaceNet
+   Same-Diff Gap: 0.6532
+
+2. HIGHEST F1 SCORE: ArcFace
+   Best F1: 0.9846
+
+3. FASTEST MODEL: FaceNet
+   Processing Time: 55.69ms
+
+--------------------------------------------------------------------------------
+OVERALL RECOMMENDATION:
+
+In the overall evaluation, the BEST MODEL is: ArcFace
+
+This model shows the best balanced performance in terms of accuracy and discriminative power.
+
+RECOMMENDATIONS BY USE CASE:
+
+• If high accuracy is required: ArcFace
+• If real-time processing is required: FaceNet
+• For security applications: FaceNet
+• For general-purpose use: ArcFace
+
+================================================================================

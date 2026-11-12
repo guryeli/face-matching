@@ -1,0 +1,243 @@
+{
+  "schema_version": 2,
+  "protocol": "LFW View 2 (10-fold, 6000 pairs)",
+  "results": [
+    {
+      "model": "arcface",
+      "n_pairs": 6000,
+      "n_failed": 0,
+      "fold_results": [
+        {
+          "fold": 0,
+          "threshold": 0.23440712131950814,
+          "accuracy": 0.9833333333333333,
+          "n_pairs": 600
+        },
+        {
+          "fold": 1,
+          "threshold": 0.23440712131950814,
+          "accuracy": 0.9883333333333333,
+          "n_pairs": 600
+        },
+        {
+          "fold": 2,
+          "threshold": 0.23440712131950814,
+          "accuracy": 1.0,
+          "n_pairs": 600
+        },
+        {
+          "fold": 3,
+          "threshold": 0.23570292392998282,
+          "accuracy": 0.995,
+          "n_pairs": 600
+        },
+        {
+          "fold": 4,
+          "threshold": 0.23440712131950814,
+          "accuracy": 0.995,
+          "n_pairs": 600
+        },
+        {
+          "fold": 5,
+          "threshold": 0.23440712131950814,
+          "accuracy": 0.9983333333333333,
+          "n_pairs": 600
+        },
+        {
+          "fold": 6,
+          "threshold": 0.23407500965409564,
+          "accuracy": 0.9966666666666667,
+          "n_pairs": 600
+        },
+        {
+          "fold": 7,
+          "threshold": 0.23440712131950814,
+          "accuracy": 1.0,
+          "n_pairs": 600
+        },
+        {
+          "fold": 8,
+          "threshold": 0.23440712131950814,
+          "accuracy": 1.0,
+          "n_pairs": 600
+        },
+        {
+          "fold": 9,
+          "threshold": 0.23440712131950814,
+          "accuracy": 1.0,
+          "n_pairs": 600
+        }
+      ],
+      "mean_accuracy": 0.9956666666666667,
+      "std_accuracy": 0.005676462121975485,
+      "ci95": 0.004060414264579428,
+      "auc": 0.9974514444444444,
+      "eer": 0.007000000000000003,
+      "eer_threshold": 0.17601051194059775,
+      "tar_at_far_1e_1": 0.9946666666666667,
+      "tar_at_far_1e_2": 0.9933333333333333,
+      "tar_at_far_1e_3": 0.9916666666666667,
+      "mean_genuine_score": 0.6268510109478498,
+      "mean_impostor_score": 0.021591509978895307,
+      "inference_ms_per_image": 46.1175741747277
+    },
+    {
+      "model": "facenet",
+      "n_pairs": 6000,
+      "n_failed": 0,
+      "fold_results": [
+        {
+          "fold": 0,
+          "threshold": 0.40258259444653854,
+          "accuracy": 0.995,
+          "n_pairs": 600
+        },
+        {
+          "fold": 1,
+          "threshold": 0.4095889580244769,
+          "accuracy": 0.9916666666666667,
+          "n_pairs": 600
+        },
+        {
+          "fold": 2,
+          "threshold": 0.4104112470380599,
+          "accuracy": 0.985,
+          "n_pairs": 600
+        },
+        {
+          "fold": 3,
+          "threshold": 0.407514840067694,
+          "accuracy": 0.9883333333333333,
+          "n_pairs": 600
+        },
+        {
+          "fold": 4,
+          "threshold": 0.4095889580244769,
+          "accuracy": 0.9933333333333333,
+          "n_pairs": 600
+        },
+        {
+          "fold": 5,
+          "threshold": 0.4095889580244769,
+          "accuracy": 0.9966666666666667,
+          "n_pairs": 600
+        },
+        {
+          "fold": 6,
+          "threshold": 0.4095889580244769,
+          "accuracy": 0.9883333333333333,
+          "n_pairs": 600
+        },
+        {
+          "fold": 7,
+          "threshold": 0.4095889580244769,
+          "accuracy": 0.9933333333333333,
+          "n_pairs": 600
+        },
+        {
+          "fold": 8,
+          "threshold": 0.4095889580244769,
+          "accuracy": 0.9983333333333333,
+          "n_pairs": 600
+        },
+        {
+          "fold": 9,
+          "threshold": 0.40258259444653854,
+          "accuracy": 0.995,
+          "n_pairs": 600
+        }
+      ],
+      "mean_accuracy": 0.9924999999999999,
+      "std_accuracy": 0.004175915660659149,
+      "ci95": 0.002987062566766523,
+      "auc": 0.9991358333333333,
+      "eer": 0.007666666666666688,
+      "eer_threshold": 0.3971155780376484,
+      "tar_at_far_1e_1": 0.9983333333333333,
+      "tar_at_far_1e_2": 0.994,
+      "tar_at_far_1e_3": 0.9716666666666667,
+      "mean_genuine_score": 0.7544922368206398,
+      "mean_impostor_score": 0.02660586157850369,
+      "inference_ms_per_image": 32.997209249258255
+    },
+    {
+      "model": "deepface",
+      "n_pairs": 6000,
+      "n_failed": 0,
+      "fold_results": [
+        {
+          "fold": 0,
+          "threshold": 0.2381041689033699,
+          "accuracy": 0.965,
+          "n_pairs": 600
+        },
+        {
+          "fold": 1,
+          "threshold": 0.2381041689033699,
+          "accuracy": 0.965,
+          "n_pairs": 600
+        },
+        {
+          "fold": 2,
+          "threshold": 0.2381041689033699,
+          "accuracy": 0.96,
+          "n_pairs": 600
+        },
+        {
+          "fold": 3,
+          "threshold": 0.21401159600871958,
+          "accuracy": 0.9533333333333334,
+          "n_pairs": 600
+        },
+        {
+          "fold": 4,
+          "threshold": 0.21377944041907712,
+          "accuracy": 0.9533333333333334,
+          "n_pairs": 600
+        },
+        {
+          "fold": 5,
+          "threshold": 0.21377944041907712,
+          "accuracy": 0.9683333333333334,
+          "n_pairs": 600
+        },
+        {
+          "fold": 6,
+          "threshold": 0.2381041689033699,
+          "accuracy": 0.9716666666666667,
+          "n_pairs": 600
+        },
+        {
+          "fold": 7,
+          "threshold": 0.2381041689033699,
+          "accuracy": 0.97,
+          "n_pairs": 600
+        },
+        {
+          "fold": 8,
+          "threshold": 0.20891449472221857,
+          "accuracy": 0.9683333333333334,
+          "n_pairs": 600
+        },
+        {
+          "fold": 9,
+          "threshold": 0.2394851925817765,
+          "accuracy": 0.965,
+          "n_pairs": 600
+        }
+      ],
+      "mean_accuracy": 0.9640000000000001,
+      "std_accuracy": 0.006488356142513964,
+      "ci95": 0.004641167908571668,
+      "auc": 0.9951562777777778,
+      "eer": 0.03366666666666664,
+      "eer_threshold": 0.2184661297445425,
+      "tar_at_far_1e_1": 0.9896666666666667,
+      "tar_at_far_1e_2": 0.9163333333333333,
+      "tar_at_far_1e_3": 0.781,
+      "mean_genuine_score": 0.49941239927839765,
+      "mean_impostor_score": 0.08820319234502748,
+      "inference_ms_per_image": 83.44561165936443
+    }
+  ]
+}

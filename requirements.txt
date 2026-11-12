@@ -1,0 +1,36 @@
+# YuzEslestirme — Face Verification Benchmark Dependencies
+# Python 3.10+ recommended (3.13 supported; see the README "Apple Silicon" note)
+
+# --- Core ---
+numpy>=1.24
+opencv-python>=4.8
+matplotlib>=3.7
+Pillow>=10.0
+
+# --- Deep learning runtimes ---
+# torch CPU/MPS/CUDA — MPS is used automatically on Apple Silicon
+torch>=2.0
+torchvision>=0.15
+# tensorflow is required by keras-facenet and deepface
+tensorflow>=2.13
+# For DeepFace backward compatibility with Keras 3
+tf-keras>=2.15
+
+# --- Face recognition models ---
+# ArcFace (buffalo_l) — InsightFace distribution
+insightface>=0.7.3
+onnxruntime>=1.16
+# For CUDA: pip install onnxruntime-gpu
+
+# FaceNet (Inception-ResNet-V1, MS-Celeb-1M)
+keras-facenet>=0.3.2
+
+# DeepFace library (default backbone: VGG-Face)
+deepface>=0.0.79
+
+# --- Utilities ---
+scipy>=1.11
+tqdm>=4.65
+# scikit-learn is no longer REQUIRED; metrics are computed
+# with pure NumPy inside utils/face_metrics.py. Still optional if wanted:
+# scikit-learn>=1.3
