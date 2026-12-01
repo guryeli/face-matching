@@ -238,3 +238,5 @@ Output files:
 
 This project is released under the GNU Affero General Public License v3.0. See `LICENSE`.
 InsightFace ArcFace remains Apache-2.0.
+
+The images under `lfw-deepfunneled/` and the official `pairs.txt` are the third-party Labeled Faces in the Wild dataset. They are not covered by this AGPL license. Copyright remains with their owners. Download the images from [LFW](http://vis-www.cs.umass.edu/lfw/) or the [deep-funneled archive](https://huggingface.co/datasets/JimmyUnleashed/LFW/resolve/main/lfw-deepfunneled.zip).
