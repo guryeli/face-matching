@@ -233,3 +233,8 @@ Output files:
 3. **Compare DeepFace backbones**: VGG-Face vs Facenet512 vs ArcFace
    (inside DeepFace) — the library's own comparison.
 4. **Quantize / ONNX runtime**: measure ArcFace in a mobile setting (-int8).
+
+## License
+
+This project is released under the GNU Affero General Public License v3.0. See `LICENSE`.
+InsightFace ArcFace remains Apache-2.0.
