@@ -25,6 +25,7 @@ reported**.
 """
 
 import os
+from pathlib import Path
 import sys
 import cv2
 import numpy as np
@@ -516,9 +517,9 @@ class LFWFaceRecognitionBenchmark:
 
 def main():
     # Configuration
-    BASE_DIR = "/Users/enesguryeli/Downloads/Yüksek Lisans Tez/PythonArastirmalar"
-    LFW_DIR = os.path.join(BASE_DIR, "YuzEslestirme/lfw-deepfunneled")
-    OUTPUT_DIR = os.path.join(BASE_DIR, "YuzEslestirme/lfw_results")
+    BASE_DIR = Path(__file__).resolve().parent
+    LFW_DIR = str(BASE_DIR / "lfw-deepfunneled")
+    OUTPUT_DIR = str(BASE_DIR / "lfw_results")
     
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     

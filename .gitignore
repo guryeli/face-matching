@@ -3,3 +3,6 @@ __pycache__/
 .DS_Store
 .ipynb_checkpoints/
 *.egg-info/
+
+# third-party datasets (download separately, see README "Data")
+lfw-deepfunneled/

@@ -234,9 +234,28 @@ Output files:
    (inside DeepFace) — the library's own comparison.
 4. **Quantize / ONNX runtime**: measure ArcFace in a mobile setting (-int8).
 
+## Data
+
+The datasets are **not** included in this repository. Download them from the original source and place them as shown:
+
+- LFW (deep-funneled): http://vis-www.cs.umass.edu/lfw/ → `lfw-deepfunneled/`
+- The official View 2 protocol file `pairs.txt` is kept in the repository.
+
+Each dataset remains subject to its own license and terms of use.
+
+## Citation
+
+If you use this code, please cite the software archive:
+
+> Güryeli, M. E., & Deniz, C. (2026). *Realtime Surveillance: Source code for face, weapon, abandoned object and crowd anomaly detection* (Version 1.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24743273
+
+This code was developed as part of the master's thesis of M. E. Güryeli at Aydın Adnan Menderes University, supervised by Assoc. Prof. Dr. Coşkun Deniz. A `CITATION.cff` file is provided ("Cite this repository" on GitHub).
+
+**Related repositories** — integrated application: [realtime-surveillance](https://github.com/guryeli/realtime-surveillance) · components: [face-detection](https://github.com/guryeli/face-detection), [face-matching](https://github.com/guryeli/face-matching), [weapon-detection](https://github.com/guryeli/weapon-detection), [abandoned-object-detection](https://github.com/guryeli/abandoned-object-detection), [crowd-anomaly-detection](https://github.com/guryeli/crowd-anomaly-detection).
+
 ## License
 
 This project is released under the GNU Affero General Public License v3.0. See `LICENSE`.
 InsightFace ArcFace remains Apache-2.0.
 
-The images under `lfw-deepfunneled/` and the official `pairs.txt` are the third-party Labeled Faces in the Wild dataset. They are not covered by this AGPL license. Copyright remains with their owners. Download the images from [LFW](http://vis-www.cs.umass.edu/lfw/) or the [deep-funneled archive](https://huggingface.co/datasets/JimmyUnleashed/LFW/resolve/main/lfw-deepfunneled.zip).
+The LFW images are not distributed with this repository and, like the protocol file `pairs.txt`, are not covered by this license (see **Data**).
