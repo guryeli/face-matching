@@ -6,3 +6,5 @@ __pycache__/
 
 # third-party datasets (download separately, see README "Data")
 lfw-deepfunneled/
+
+conference/results/aligned_crops.npz
