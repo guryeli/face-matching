@@ -1,0 +1,212 @@
+[
+ {
+  "score": 0.9588,
+  "a": "Gabrielle_Rose_0001.jpg",
+  "b": "Martha_Bowen_0002.jpg",
+  "same_person_two_names": false
+ },
+ {
+  "score": 0.7732,
+  "a": "Diana_Taurasi_0002.jpg",
+  "b": "Shavon_Earp_0001.jpg",
+  "same_person_two_names": false
+ },
+ {
+  "score": 0.7452,
+  "a": "Carolina_Moraes_0002.jpg",
+  "b": "Isabela_Moraes_0001.jpg",
+  "same_person_two_names": false
+ },
+ {
+  "score": 0.741,
+  "a": "Diana_Taurasi_0001.jpg",
+  "b": "Shavon_Earp_0001.jpg",
+  "same_person_two_names": false
+ },
+ {
+  "score": 0.7214,
+  "a": "John_Barnett_0001.jpg",
+  "b": "John_Burnett_0001.jpg",
+  "same_person_two_names": false
+ },
+ {
+  "score": 0.7137,
+  "a": "Chyung_Dai-chul_0001.jpg",
+  "b": "Dai_Chul_Chyung_0001.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.7079,
+  "a": "Joseph_Blatter_0001.jpg",
+  "b": "Sepp_Blatter_0003.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.7001,
+  "a": "Nan_Wang_0003.jpg",
+  "b": "Wang_Nan_0001.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.6995,
+  "a": "Hasan_Wirayuda_0001.jpg",
+  "b": "Hassan_Wirajuda_0002.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.6914,
+  "a": "Joseph_Blatter_0002.jpg",
+  "b": "Sepp_Blatter_0002.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.6719,
+  "a": "Hasan_Wirayuda_0001.jpg",
+  "b": "Hassan_Wirajuda_0001.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.6559,
+  "a": "Mireya_Elisa_Moscoso_Rodriguez_0001.jpg",
+  "b": "Mireya_Moscoso_0005.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.6528,
+  "a": "Felipe_De_Borbon_0001.jpg",
+  "b": "Prince_Felipe_0001.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.6513,
+  "a": "Joseph_Blatter_0002.jpg",
+  "b": "Sepp_Blatter_0001.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.6388,
+  "a": "Flor_Montulo_0002.jpg",
+  "b": "Nora_Bendijo_0001.jpg",
+  "same_person_two_names": false
+ },
+ {
+  "score": 0.6372,
+  "a": "Mireya_Elisa_Moscoso_Rodriguez_0001.jpg",
+  "b": "Mireya_Moscoso_0004.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.6278,
+  "a": "Joseph_Blatter_0002.jpg",
+  "b": "Sepp_Blatter_0003.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.6129,
+  "a": "John_Gruden_0001.jpg",
+  "b": "Jon_Gruden_0006.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.6088,
+  "a": "Nan_Wang_0002.jpg",
+  "b": "Wang_Nan_0001.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.6063,
+  "a": "Mireya_Elisa_Moscoso_Rodriguez_0001.jpg",
+  "b": "Mireya_Moscoso_0002.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.6058,
+  "a": "Cristina_Fernandez_0002.jpg",
+  "b": "Cristina_Kirchner_0001.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.6031,
+  "a": "Joseph_Blatter_0001.jpg",
+  "b": "Sepp_Blatter_0002.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.6029,
+  "a": "Nan_Wang_0001.jpg",
+  "b": "Wang_Nan_0001.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.5994,
+  "a": "John_Gruden_0001.jpg",
+  "b": "Jon_Gruden_0001.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.5884,
+  "a": "Mireya_Elisa_Moscoso_Rodriguez_0001.jpg",
+  "b": "Mireya_Moscoso_0003.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.5794,
+  "a": "John_Gruden_0001.jpg",
+  "b": "Jon_Gruden_0002.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.5779,
+  "a": "Nan_Wang_0004.jpg",
+  "b": "Wang_Nan_0001.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.5708,
+  "a": "Odai_Hussein_0001.jpg",
+  "b": "Uday_Hussein_0001.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.5673,
+  "a": "Lane_Bryant_0001.jpg",
+  "b": "Roseanne_Barr_0003.jpg",
+  "same_person_two_names": false
+ },
+ {
+  "score": 0.5659,
+  "a": "Joseph_Blatter_0001.jpg",
+  "b": "Sepp_Blatter_0001.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.5599,
+  "a": "John_Gruden_0001.jpg",
+  "b": "Jon_Gruden_0003.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.5456,
+  "a": "John_Gruden_0001.jpg",
+  "b": "Jon_Gruden_0005.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.5446,
+  "a": "Carolina_Moraes_0001.jpg",
+  "b": "Isabela_Moraes_0001.jpg",
+  "same_person_two_names": false
+ },
+ {
+  "score": 0.5435,
+  "a": "John_Gruden_0001.jpg",
+  "b": "Jon_Gruden_0007.jpg",
+  "same_person_two_names": true
+ },
+ {
+  "score": 0.529,
+  "a": "Lane_Bryant_0001.jpg",
+  "b": "Roseanne_Barr_0002.jpg",
+  "same_person_two_names": false
+ }
+]

@@ -1,0 +1,14 @@
+{
+ "n_images": 300,
+ "box_width_in_112_crop_median": 80.95464551316715,
+ "box_width_iqr": [
+  78.80036722510309,
+  83.22909740299357
+ ],
+ "crop_side_over_box_width_median": 1.3834907223974051,
+ "iqr": [
+  1.345683476364318,
+  1.4213131998189406
+ ],
+ "detector": "SCRFD-10GF (buffalo_l det_10g), 320x320 input, largest face; 300 LFW people, first image each, numpy default_rng(0)"
+}

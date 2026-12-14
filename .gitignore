@@ -8,3 +8,6 @@ __pycache__/
 lfw-deepfunneled/
 
 conference/results/aligned_crops.npz
+
+# crops and embeddings derived from LFW (conference scripts)
+conference/cache/
